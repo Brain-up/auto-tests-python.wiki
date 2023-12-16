@@ -19,6 +19,6 @@ Parent page: [Site Structure](https://github.com/Brain-up/auto-tests-python/wiki
 | xx | 08.05 | По 4 слова из 12 | Речевые упражнения (готовы для занятий) \| Audibly | https://brainup.site/groups/2/series/3/subgroup/51 | 30 links to exercises | https://brainup.site/groups/2/series/3/subgroup/51/exercise/1230/task/1230 | 
 | xx | 08.06 | По 4 слова из 16 | Речевые упражнения (готовы для занятий) \| Audibly | https://brainup.site/groups/2/series/3/subgroup/52 | 14 links to exercises | https://brainup.site/groups/2/series/3/subgroup/52/exercise/1257/task/1257 |
 | xx | 08.07 | По 5 слов из 15 | Речевые упражнения (готовы для занятий) \| Audibly | https://brainup.site/groups/2/series/3/subgroup/53 | 12 links to exercises | https://brainup.site/groups/2/series/3/subgroup/53/exercise/1271/task/1271 |  
-| xx | 08.08 | По 6 слова из 18 | Речевые упражнения (готовы для занятий) \| Audibly | https://brainup.site/groups/2/series/3/subgroup/54 | 19 links to exercises | https://brainup.site/groups/2/series/3/subgroup/54/exercise/1292/task/1292 |  
+| xx | 08.08 | По 6 слов из 18 | Речевые упражнения (готовы для занятий) \| Audibly | https://brainup.site/groups/2/series/3/subgroup/54 | 19 links to exercises | https://brainup.site/groups/2/series/3/subgroup/54/exercise/1292/task/1292 |  
 
 > _xx - numbering will be specified later if we decide it is necessary_ 
