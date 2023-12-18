@@ -21,6 +21,6 @@ Parent page: [Site Structure](https://github.com/Brain-up/auto-tests-python/wiki
 | xx | 12.07 | 1 слово из 6 | Речевые упражнения (готовы для занятий) \| Audibly | [URL](https://brainup.site/groups/2/series/17/subgroup/121) | 6 links to exercises | [URL](https://brainup.site/groups/2/series/17/subgroup/121/exercise/1935/task/1923) |
 | xx | 12.08 | 2 слова из 4 | Речевые упражнения (готовы для занятий) \| Audibly | [URL](https://brainup.site/groups/2/series/17/subgroup/122) | 6 links to exercises | [URL](https://brainup.site/groups/2/series/17/subgroup/122/exercise/1941/task/1929) |
 | xx | 12.09 | 3 слова из 6 | Речевые упражнения (готовы для занятий) \| Audibly | [URL](https://brainup.site/groups/2/series/17/subgroup/124) | 10 links to exercises | [URL](https://brainup.site/groups/2/series/17/subgroup/124/exercise/1953/task/1941) |
-| xx | 12.10 | 2 слова из 6 | Речевые упражнения (готовы для занятий) \| Audibly | [URL](https://brainup.site/groups/2/series/17/subgroup/123) | 21 links to exercises | [URL](https://brainup.site/groups/2/series/17/subgroup/123/exercise/1947task/1935) |
+| xx | 12.10 | 2 слова из 6 | Речевые упражнения (готовы для занятий) \| Audibly | [URL](https://brainup.site/groups/2/series/17/subgroup/123) | 21 links to exercises | [URL](https://brainup.site/groups/2/series/17/subgroup/123/exercise/1947/task/1935) |
 
 > _xx - numbering will be specified later if we decide it is necessary_ 
