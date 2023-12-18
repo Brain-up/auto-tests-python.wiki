@@ -1,5 +1,5 @@
 ##  C.   ***Available pages for AUTHORIZED users only***  
-Parent page: [Site Structure](https://github.com/alena-krauchuk/pythonProject1/issues/2)
+Parent page: [Site Structure](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure)
 ###  ***web pages C05-C12 - speech exercises in Russian***  
 | № | № | Locale | Page Name | Page Title | Page URL |   |
 | ----------- | ----------- |  ----------- |  ----------- |  ----------- |  ----------- |  ----------- |  
