@@ -3,7 +3,7 @@ Parent page: [Site Structure](https://github.com/Brain-up/auto-tests-python/wiki
 ###  ***web pages C05-C12 - speech exercises in Russian***  
 | № | № | Locale | Page Name | Page Title | Page URL |   |
 | ----------- | ----------- |  ----------- |  ----------- |  ----------- |  :-----------: |  ----------- |  
-| 14 | 06 | RU | Речевые упражнения (готовы для занятий) / Слова | Речевые упражнения (готовы для занятий) \| Audibly | [URL](https://brainup.site/groups/2/series/2) | 46 card-links |  
+| 14 | 06 | RU | Речевые упражнения (готовы для занятий) / Слова | Речевые упражнения (готовы для занятий) \| Audibly | [URL](https://brainup.site/groups/2/series/1) | 46 card-links |  
 
 #### ***Pages with exercise groups, available via 46 card-links***:
 
