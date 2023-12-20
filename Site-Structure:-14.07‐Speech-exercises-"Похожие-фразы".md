@@ -1,7 +1,7 @@
 Parent page: [Site Structure](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure), position 15.07    
 Page Name: Речевые упражнения (готовы для занятий) / Похожие фразы    
-Page URL: https://brainup.site/groups/2/series/2
-Locale: RU
+Page URL: https://brainup.site/groups/2/series/2    
+Locale: RU    
 
 #### ***Subgroups in the group "Похожие фразы"***:
 
