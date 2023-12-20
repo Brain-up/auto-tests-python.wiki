@@ -9,3 +9,6 @@ and description like `#TaskNumber #Task_Title what was really done in this MR`
 
 3. Naming
 naming-rules: "When using an acronym as part of a declaration name, capitalize it if it consists of two letters (IOStream); capitalize only the first letter if it is longer (XmlFormatter, HttpInputStream)."
+
+4. Site structure use cases:
+- write parametrized tests
