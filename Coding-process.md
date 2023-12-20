@@ -12,3 +12,4 @@ naming-rules: "When using an acronym as part of a declaration name, capitalize i
 
 4. Site structure use cases:
 - write parametrized tests
+- to easier understand site 
