@@ -3,7 +3,7 @@ Page Name: Речевые упражнения (готовы для заняти
 Page URL:  https://brainup.site/groups/2/series/1    
 Locale: RU    
 
-***Subgroups in the group "Слова"***:    
+#### ***Subgroups in the group "Слова"***:    
 
 > _in each subgroup, only the specified exercises are available to a user by a direct links; <br>all other exercises become available after successful completion of the previous ones_
 
