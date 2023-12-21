@@ -60,7 +60,7 @@
 # II. Speech exercises structure (RU)  
 
 ### ***Speech exercises "Слова"***  
-Position in Common Structure: [14.06](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure/#web-pages-c05-c12---speech-exercises-in-russian)    
+Position in Common Site Structure: [14.06](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure/#web-pages-c05-c12---speech-exercises-in-russian)    
 Page Name: Речевые упражнения (готовы для занятий) / Слова    
 Page URL:  https://brainup.site/groups/2/series/1        
 
@@ -117,7 +117,7 @@ Page URL:  https://brainup.site/groups/2/series/1
 ***
 
 ### ***Speech exercises "Похожие фразы"***  
-Position in Common Structure: [15.07](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure/#web-pages-c05-c12---speech-exercises-in-russian)    
+Position in Common Site Structure: [15.07](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure/#web-pages-c05-c12---speech-exercises-in-russian)    
 Page Name: Речевые упражнения (готовы для занятий) / Похожие фразы    
 Page URL:  https://brainup.site/groups/2/series/2        
 
@@ -134,7 +134,7 @@ Page URL:  https://brainup.site/groups/2/series/2
 ***
 
 ### ***Speech exercises "Группа слов"***  
-Position in Common Structure: [16.08](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure/#web-pages-c05-c12---speech-exercises-in-russian)    
+Position in Common Site Structure: [16.08](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure/#web-pages-c05-c12---speech-exercises-in-russian)    
 Page Name: Речевые упражнения (готовы для занятий) / Группа слов    
 Page URL:  https://brainup.site/groups/2/series/3        
 
@@ -153,7 +153,7 @@ Page URL:  https://brainup.site/groups/2/series/3
 ***
 
 ### ***Speech exercises "Предложения"***  
-Position in Common Structure: [17.09](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure/#web-pages-c05-c12---speech-exercises-in-russian)    
+Position in Common Site Structure: [17.09](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure/#web-pages-c05-c12---speech-exercises-in-russian)    
 Page Name: Речевые упражнения (готовы для занятий) / Предложения    
 Page URL:  https://brainup.site/groups/2/series/4        
 
@@ -169,7 +169,7 @@ Page URL:  https://brainup.site/groups/2/series/4
 ***
 
 ### ***Speech exercises "Дихотическое слушание"***  
-Position in Common Structure: [18.10](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure/#web-pages-c05-c12---speech-exercises-in-russian)    
+Position in Common Site Structure: [18.10](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure/#web-pages-c05-c12---speech-exercises-in-russian)    
 Page Name: Речевые упражнения (готовы для занятий) / Дихотическое слушание    
 Page URL:  https://brainup.site/groups/2/series/5        
 
@@ -177,7 +177,7 @@ Page URL:  https://brainup.site/groups/2/series/5
 ***
 
 ### ***Speech exercises "Слова с частотной группировкой"***  
-Position in Common Structure: [19.11](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure/#web-pages-c05-c12---speech-exercises-in-russian)    
+Position in Common Site Structure: [19.11](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure/#web-pages-c05-c12---speech-exercises-in-russian)    
 Page Name: Речевые упражнения (готовы для занятий) / Слова с частотной группировкой    
 Page URL:  https://brainup.site/groups/2/series/6        
 
@@ -191,7 +191,7 @@ Page URL:  https://brainup.site/groups/2/series/6
 ***
 
 ### ***Speech exercises "Слова Королёвой"***  
-Position in Common Structure: [20.12](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure/#web-pages-c05-c12---speech-exercises-in-russian)    
+Position in Common Site Structure: [20.12](https://github.com/Brain-up/auto-tests-python/wiki/Site-Structure/#web-pages-c05-c12---speech-exercises-in-russian)    
 Page Name: Речевые упражнения (готовы для занятий) / Слова Королёвой    
 Page URL:  https://brainup.site/groups/2/series/17        
 
@@ -209,7 +209,3 @@ Page URL:  https://brainup.site/groups/2/series/17
 | 12.08 | 2 слова из 4 | Речевые упражнения <br>(готовы для занятий) \| <br>Audibly | [URL](https://brainup.site/groups/2/series/17/subgroup/122) | 6 links to <br>exercises | [URL](https://brainup.site/groups/2/series/17/subgroup/122/exercise/1941/task/1929) |
 | 12.09 | 3 слова из 6 | Речевые упражнения <br>(готовы для занятий) \| <br>Audibly | [URL](https://brainup.site/groups/2/series/17/subgroup/124) | 10 links to <br>exercises | [URL](https://brainup.site/groups/2/series/17/subgroup/124/exercise/1953/task/1941) |
 | 12.10 | 2 слова из 6 | Речевые упражнения <br>(готовы для занятий) \| <br>Audibly | [URL](https://brainup.site/groups/2/series/17/subgroup/123) | 21 links to <br>exercises | [URL](https://brainup.site/groups/2/series/17/subgroup/123/exercise/1947/task/1935) |    
-
-
-
-
