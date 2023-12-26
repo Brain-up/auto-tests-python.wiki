@@ -1,10 +1,10 @@
 ### 1. Create file _.env_ in the root of the repository and add in _.gitignore_
 
-### 2. Save variable values:
+### 2. Save variable values in _.env_ file:
 
 ![image](https://github.com/Brain-up/auto-tests-python/assets/71374230/f61b9f80-6e12-4813-88fa-f9e0fd9d0cc3)
 
-### 3. Create variable in actions [secrets](https://github.com/Brain-up/auto-tests-python/settings/secrets/actions):
+### 3. Create a variable in GitHub Actions [secrets](https://github.com/Brain-up/auto-tests-python/settings/secrets/actions):
 
 ![image](https://github.com/Brain-up/auto-tests-python/assets/71374230/71157405-96c9-477a-bfd6-4da962a8e673)
 
