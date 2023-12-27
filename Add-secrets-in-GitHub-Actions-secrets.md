@@ -1,4 +1,4 @@
-### 1. Create `.env` file in the root of the repository and add it to `.gitignore`
+### 1. Create `.env` file in the root of your local repository and add it to `.gitignore`
 
 ### 2. Save variable values in `.env` file:
 
